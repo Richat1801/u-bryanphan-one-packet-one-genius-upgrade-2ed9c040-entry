@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--bryanphan--one--packet--one--genius--upgrade--2ed9c040-orange)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Richat1801%2Fu--bryanphan--one--packet--one--genius--upgrade--2ed9c040--entry-black)](https://github.com/Richat1801/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040-entry)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/Richat1801/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/Richat1801/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
 Entry for the make.fun bounty
 [u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040):
